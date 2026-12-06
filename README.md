@@ -9,4 +9,4 @@ Free, browser-only MyInvois e-Invoice deadline and penalty checker for Malaysian
 - Consolidated e-Invoice deadline: 7 calendar days after month end
 - English with a Bahasa Melayu summary; no data leaves the browser
 
-Live: https://jwrkh0943-ctrl.github.io/my-calc/
+Live: https://rulecalc.io/my-calc/
