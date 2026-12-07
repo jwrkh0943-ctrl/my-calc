@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EPF, SOCSO and EIS calculator 2026: take-home pay in Malaysia</title>
+<meta name="description" content="Work out EPF (11%), SOCSO (0.5%), EIS (0.2%) and optional LINDUNG 24 Jam from your monthly wage, using KWSP's Third Schedule wage bands and PERKESO's RM6,000 ceiling. Net pay, employer cost and a full table. Free, in your browser.">
+<link rel="canonical" href="https://rulecalc.io/my-calc/epf-socso-eis-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2935953160873995" crossorigin="anonymous"></script>
+<meta name="theme-color" content="#0f4c81">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MY Pay Lab">
+<meta property="og:title" content="EPF, SOCSO and EIS calculator 2026 — Malaysian take-home pay">
+<meta property="og:description" content="Work out EPF (11%), SOCSO (0.5%), EIS (0.2%) and optional LINDUNG 24 Jam from your monthly wage, using KWSP's Third Schedule wage bands and PERKESO's RM6,000 ceiling. Net pay, employer cost and a full table. Free, in your browser.">
+<meta property="og:url" content="https://rulecalc.io/my-calc/epf-socso-eis-calculator.html">
+<meta property="og:locale" content="en_MY">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4c81'/%3E%3Ctext x='32' y='43' font-size='22' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3ERM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{max-width:100%}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+:root{
+--bg:#f6f7f4;--card:#ffffff;--ink:#121a21;--sub:#5a6672;--line:#e2e7e0;
+--brand:#0f4c81;--brand-dark:#0c3a62;--brand-soft:#e8f0f8;--accent:#2f8f6b;
+--good:#0a7d5c;--bad:#b3261e;--warn:#8a5a00;--radius:16px;
+--shadow:0 1px 2px rgba(16,24,40,.05),0 10px 30px -18px rgba(16,24,40,.3);
+--num:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+:root{--bg:#0e1418;--card:#151d23;--ink:#edf2f5;--sub:#9aa8b3;--line:#26333c;--brand-soft:#17262a;--shadow:0 1px 2px rgba(0,0,0,.4),0 14px 34px -22px #000}
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--card);padding:8px 14px;border-radius:10px;z-index:9}
+body>header.site-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,var(--card));backdrop-filter:saturate(150%) blur(12px);border-bottom:1px solid var(--line)}
+.head-inner{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:16px;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;font-size:13px;font-weight:800}
+.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--sub);letter-spacing:0}
+.nav{display:flex;gap:4px;flex-wrap:wrap;font-size:13.5px;font-weight:650}
+.nav a{padding:6px 10px;border-radius:9px;color:var(--sub)}
+.nav a:hover,.nav a[aria-current]{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+main{padding:26px 0 10px}
+.hero{padding:6px 0 4px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:5px 12px}
+h1{font-size:clamp(1.55rem,1rem + 2.4vw,2.4rem);line-height:1.16;letter-spacing:-.03em;margin:14px 0 10px;font-weight:830}
+h1 .hl{color:var(--brand)}
+.lede{font-size:16.5px;color:var(--sub);max-width:62ch;margin:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:12.5px;color:var(--sub);font-weight:600}
+.hero-meta span::before{content:"✓ ";color:var(--good);font-weight:800}
+.local-badge{display:inline-flex;flex-wrap:wrap;gap:4px 8px;margin-top:12px;padding:7px 13px;border:1px solid var(--line);border-radius:14px;background:var(--brand-soft);font-size:12.5px;font-weight:650}
+.answer{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between;margin:20px 0 18px;padding:18px 20px;border-radius:var(--radius);background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.answer .big small{display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
+.answer .big span{font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:830;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.answer .txt{font-size:13.5px;max-width:46ch;opacity:.95;line-height:1.55}
+.answer .chips-inline{display:flex;gap:8px;flex-wrap:wrap;font-size:12px}
+.answer .chips-inline span{background:rgba(255,255,255,.16);border-radius:999px;padding:5px 11px}
+.answer.neg{background:linear-gradient(100deg,var(--brand),#8a3324)}
+.calc-wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:16px;align-items:start}
+@media(max-width:860px){.calc-wrap{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:16px;letter-spacing:-.01em}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:13px;font-weight:750;margin-bottom:5px}
+.inputbox{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.inputbox:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.inputbox .pre,.inputbox .suf{padding:0 10px;font-size:13px;font-weight:750;color:var(--sub);background:var(--brand-soft)}
+.inputbox .pre{display:flex;align-items:center;align-self:stretch}
+.inputbox input{border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-weight:700;font-size:16px;padding:10px;width:100%;font-variant-numeric:tabular-nums}
+select{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14.5px;font-weight:650}
+.hint{display:block;font-size:12px;color:var(--sub);margin-top:4px;line-height:1.45}
+details.adv{margin:6px 0 0;border-top:1px dashed var(--line);padding-top:10px}
+details.adv summary{cursor:pointer;font-size:13px;font-weight:750;color:var(--brand-dark)}
+.mt8{margin-top:8px}.mt16{margin-top:16px}
+.result-card .result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.result-card h3{margin:0;font-size:16px}
+.badge{font-size:11.5px;font-weight:750;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:4px 10px}
+.bigRow{display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;padding:6px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.bigRow .lbl{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--sub)}
+.bigRow .num{font-size:clamp(1.45rem,3vw,1.95rem);font-weight:830;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.delta{font-size:12.5px;font-weight:750;border-radius:999px;padding:4px 10px;background:var(--brand-soft);color:var(--brand-dark)}
+.delta.neg{background:#fdecea;color:#b42318}
+.delta.pos{background:#e6f5ee;color:#0a7d5c}
+.rrow{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.rrow:last-child{border-bottom:0}
+.rrow .k{color:var(--sub)}
+.rrow .v{font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rrow .v.neg{color:var(--bad)}
+.rrow .v.pos{color:var(--good)}
+.rrow.total{border-top:2px solid var(--line);border-bottom:0;margin-top:4px;padding-top:10px;font-weight:800;font-size:15px}
+.note{font-size:12px;color:var(--sub);margin:10px 0 0;line-height:1.5}
+.section{margin:34px 0 0}
+.section h2{font-size:clamp(1.2rem,1rem + .9vw,1.55rem);letter-spacing:-.02em;margin:0 0 6px}
+.section .sub{color:var(--sub);font-size:14px;margin:0 0 12px}
+.prose p{margin:0 0 10px}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.kpi small{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--sub)}
+.kpi b{display:block;font-size:19px;letter-spacing:-.02em;margin-top:3px}
+.kpi span{display:block;font-size:12.5px;color:var(--sub);margin-top:3px;line-height:1.45}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table.tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+table.tbl th,table.tbl td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+table.tbl th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--sub);background:var(--brand-soft)}
+table.tbl td:not(:first-child){font-variant-numeric:tabular-nums}
+table.tbl tr:last-child td{border-bottom:0}
+table.tbl tr.hl td{background:var(--brand-soft);font-weight:750}
+.table-note{font-size:12px;color:var(--sub);margin:8px 0 0}
+.callout{margin-top:14px;padding:13px 15px;border-radius:13px;background:var(--brand-soft);border:1px solid var(--line);font-size:14px}
+.callout.warn{background:#fff8e8;border-color:#f2e0b6}
+@media (prefers-color-scheme: dark){.callout.warn{background:#2a2113;border-color:#4a3a1a}}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.two-col{grid-template-columns:1fr}}
+.faq details{border:1px solid var(--line);border-radius:13px;background:var(--card);padding:0;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:750;padding:13px 15px;font-size:14.5px}
+.faq .ans{padding:0 15px 13px;font-size:14px;color:var(--ink)}
+.faq .ans p{margin:0}
+.sources{margin-top:16px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:13.5px}
+.sources h3{margin:0 0 8px;font-size:14px}
+.sources .src-date{font-size:11.5px;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:3px 9px;margin-left:6px}
+.sources ul{margin:0;padding-left:18px}
+.sources li{margin-bottom:5px}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.related a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;color:var(--ink);box-shadow:var(--shadow)}
+.related a:hover{border-color:var(--brand);text-decoration:none}
+.related strong{display:block;font-size:14.5px;letter-spacing:-.01em}
+.related span{display:block;font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.45}
+footer.site{margin-top:40px;border-top:1px solid var(--line);background:var(--card);padding:24px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+.foot{font-size:13px;color:var(--sub)}
+.foot h4{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);margin:0 0 8px}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin-bottom:5px}
+.foot-brand{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.copy{font-size:12px;color:var(--sub);margin-top:18px}
+.mono{font-variant-numeric:tabular-nums}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Malaysia EPF, SOCSO and EIS salary calculator 2026","url":"https://rulecalc.io/my-calc/epf-socso-eis-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any browser","inLanguage":"en-MY","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"MYR"},"description":"Calculates Malaysian employee deductions and net pay: EPF employee and employer shares from the KWSP Third Schedule, SOCSO first and second category contributions, EIS, and the optional LINDUNG 24 Jam (SKBBK) 0.75% contribution.","featureList":["EPF Third Schedule wage bands","Employer 13% / 12% / 4% rates","SOCSO 0.5% / 1.75% up to RM6,000","EIS 0.2% + 0.2%","LINDUNG 24 Jam 0.75% option","Net pay and employer cost"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MY Pay Lab","item":"https://rulecalc.io/my-calc/"},{"@type":"ListItem","position":2,"name":"EPF, SOCSO and EIS on a monthly wage — to the sen","item":"https://rulecalc.io/my-calc/epf-socso-eis-calculator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is deducted from a RM4,000 salary in Malaysia?","acceptedAnswer":{"@type":"Answer","text":"For a citizen under 60 in 2026: EPF RM440, SOCSO RM19.75 and EIS RM7.90 — RM467.65 in total, leaving RM3,532.35 before tax. The employer separately pays RM520 of EPF, RM69.35 of SOCSO and RM7.90 of EIS."}},{"@type":"Question","name":"Is EPF 11% of my exact salary?","acceptedAnswer":{"@type":"Answer","text":"No. KWSP's Third Schedule sets a fixed contribution for each wage band, and the amount is 11% of the top of your band, rounded up. Employers that multiply your exact wage by 11% remit the wrong amount, even if the difference is small."}},{"@type":"Question","name":"What is the SOCSO wage ceiling in 2026?","acceptedAnswer":{"@type":"Answer","text":"RM6,000 a month, in force since 1 October 2024. Wages above RM6,000 use the highest band: RM104.15 employer and RM29.75 employee for the standard first category, plus LINDUNG 24 Jam where it applies."}},{"@type":"Question","name":"Do I have to pay LINDUNG 24 Jam?","acceptedAnswer":{"@type":"Answer","text":"It is mandatory for foreign workers from 1 June 2026 at 0.75% of wages, paid entirely by the employee. For Malaysian employees it became voluntary from 8 July 2026, after a Cabinet decision; those who opted out pay only the 0.5% invalidity share."}},{"@type":"Question","name":"At what age do I stop contributing to EPF?","acceptedAnswer":{"@type":"Answer","text":"From age 60 an employee contributes nothing and the employer contributes 4%, and contributions stop entirely at 75. SOCSO and EIS also change: workers who reached 60 move to the second category, and EIS stops once you are 60."}},{"@type":"Question","name":"Does my bonus change the EPF rate?","acceptedAnswer":{"@type":"Answer","text":"Yes. The employer's rate depends on the wages for that month. A bonus that lifts a RM4,500 wage above RM5,000 moves the employer to 12% for that month, and the employee share is recalculated on the higher band as well."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">RM</span><span>MY Pay Lab<small>EPF, SOCSO and tax calculators 2026</small></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="epf-socso-eis-calculator.html" aria-current="page">EPF &amp; SOCSO</a>
+      <a href="pcb-income-tax-calculator.html">PCB &amp; income tax</a>
+      <a href="overtime-calculator-malaysia.html">Overtime</a>
+      <a href="index.html">e-Invoice</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow">KWSP Third Schedule · PERKESO RM6,000 ceiling · 2026</span>
+    <h1>EPF, SOCSO and EIS on a monthly wage — to the sen</h1>
+    <div class="local-badge" role="note">🔒 100% client-side · No sign-up · Your numbers stay in this browser</div>
+    <p class="lede">Enter your gross monthly wage to get every statutory deduction, the net pay that reaches your account, and the employer cost behind it.</p>
+    <div class="hero-meta">
+      <span>KWSP and PERKESO rates · checked 07/12/2026</span>
+      <span>100% in your browser</span>
+      <span>Free, no sign-up</span>
+    </div>
+  </section>
+
+  
+  <div class="answer" id="answerBar">
+    <div class="big"><small>Net pay</small><span id="aNet">RM0.00</span></div>
+    <div class="txt" id="aText">Enter a monthly wage.</div>
+    <div class="chips-inline"><span>EPF <b id="aEpf">RM0.00</b></span><span>SOCSO <b id="aSocso">RM0.00</b></span></div>
+  </div>
+
+
+  <section class="section" id="calc">
+    <h2 class="sr-only" style="position:absolute;left:-9999px">Calculator</h2>
+    <div class="calc-wrap">
+      <form class="card form-card" id="form" autocomplete="off" onsubmit="return false">
+        
+        <h3>Your monthly wage</h3>
+        <div class="field">
+          <label for="wage">Gross monthly wage</label>
+          <div class="inputbox"><span class="pre">RM</span><input type="number" id="wage" value="4000" min="0" step="50" inputmode="decimal"></div>
+          <span class="hint">Basic salary plus fixed allowances before any deduction. EPF uses gross wages; SOCSO and EIS stop at RM6,000.</span>
+        </div>
+        <div class="field">
+          <label for="citizen">Employee status</label>
+          <select id="citizen">
+            <option value="local" selected>Malaysian citizen or permanent resident</option>
+            <option value="foreign">Foreign worker (EPF 2% + 2%)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <select id="age">
+            <option value="59" selected>Below 60</option>
+            <option value="60">60 and above (EPF 0% employee, 4% employer)</option>
+          </select>
+        </div>
+        <label style="display:flex;gap:9px;align-items:flex-start;font-size:13px;font-weight:650;line-height:1.4"><input type="checkbox" id="skbbk" style="margin-top:3px"> Include <b>LINDUNG 24 Jam</b> (0.75% from the employee, phase 1 from 1 June 2026)</label>
+        <span class="hint" style="margin-left:26px">Mandatory for foreign workers. Voluntary for local employees, who can opt in through the employer.</span>
+
+      </form>
+      <div class="card result-card" id="resultCard">
+        
+        <div class="result-head"><h3>Result</h3><span class="badge" id="rBand">Wage band</span></div>
+        <div class="bigRow"><div><div class="lbl">Net pay this month</div><div class="num" id="rNet">RM0.00</div></div><div class="delta" id="rRatio">0%</div></div>
+        <div class="rrow"><span class="k">Gross wage</span><span class="v" id="rWage">RM0.00</span></div>
+        <div class="rrow"><span class="k">EPF employee (<span id="rEpfPct">11%</span>)</span><span class="v neg" id="rEpfEe">RM0.00</span></div>
+        <div class="rrow"><span class="k">SOCSO employee</span><span class="v neg" id="rSocEe">RM0.00</span></div>
+        <div class="rrow"><span class="k">EIS employee</span><span class="v neg" id="rEisEe">RM0.00</span></div>
+        <div class="rrow"><span class="k">LINDUNG 24 Jam (optional)</span><span class="v neg" id="rSkb">—</span></div>
+        <div class="rrow total"><span class="k">Total deducted</span><span class="v" id="rDed">RM0.00</span></div>
+        <div class="rrow"><span class="k">EPF employer</span><span class="v" id="rEpfEr">RM0.00</span></div>
+        <div class="rrow"><span class="k">EPF total credited to your account</span><span class="v" id="rEpfTotal">RM0.00</span></div>
+        <div class="rrow"><span class="k">SOCSO employer</span><span class="v" id="rSocEr">RM0.00</span></div>
+        <div class="rrow"><span class="k">EIS employer</span><span class="v" id="rEisEr">RM0.00</span></div>
+        <div class="rrow"><span class="k">Employer's total cost</span><span class="v" id="rErCost">RM0.00</span></div>
+        <div class="rrow"><span class="k">Net pay over 12 months</span><span class="v" id="rAnnualNet">RM0.00</span></div>
+        <p class="note">EPF follows the Third Schedule wage bands, not a flat percentage: the contribution is 11% (employee) and 13% or 12% (employer) of the top of your wage band, rounded up. SOCSO and EIS follow PERKESO's banded schedule.</p>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <h2>Take-home pay at a glance</h2>
+    <p class="sub">Employee deductions and net pay for a Malaysian citizen under 60, standard EPF rates.</p>
+    <div class="table-scroll">
+      <table class="tbl">
+        <thead><tr><th>Wage</th><th>EPF you</th><th>EPF employer</th><th>EPF total</th><th>SOCSO you</th><th>SOCSO employer</th><th>EIS you</th><th>Net pay</th></tr></thead>
+        <tbody id="epfBody"></tbody>
+      </table>
+    </div>
+    <p class="table-note">EPF uses the Third Schedule wage bands effective October 2025 wages. EIS is 0.2% + 0.2% on the first RM6,000. LINDUNG 24 Jam excluded here.</p>
+  </section>
+
+  <section class="section">
+    <h2>Why 11% is not the answer you get</h2>
+    <div class="two-col">
+      <div class="card"><h3>EPF uses wage bands</h3>
+        <p class="prose">KWSP does not let employers multiply your exact wage by 11%. Contributions are read from the Third Schedule, where each band of wages has a fixed amount. On RM3,250 the employee share is <b>RM359</b>, not the RM358 you get from 11% — and on RM6,710.80 it is <b>RM748</b> against RM738 from the percentage. Above RM20,000 a month the percentages apply to your actual wages, with the total rounded up to the next ringgit.</p>
+        <p class="prose">The employer pays 13% up to RM5,000 and 12% above it, and 4% once you are 60 or older, when the employee stops contributing.</p>
+      </div>
+      <div class="card"><h3>What changed in 2026</h3>
+        <p class="prose"><b>LINDUNG 24 Jam</b> (the non-employment injury scheme, SKBBK) started on 1 June 2026 at 0.75% of wages, fully paid by the employee, capped at RM6,000 of wages. It is mandatory for foreign workers and voluntary for local employees, who had until 31 August 2026 to opt out. The rate rises to 1.00% from June 2028 and 1.25% from June 2031.</p>
+        <p class="prose">SOCSO stays at 1.75% employer and 0.5% employee on wages up to RM6,000, plus 0.75% for LINDUNG 24 Jam where it applies. EIS stays at 0.2% each.</p>
+      </div>
+    </div>
+    <div class="callout warn"><b>Bonus months.</b> EPF is charged on bonuses too. If a RM4,500 wage plus a one-month bonus pushes the month above RM5,000, the employer's 12% rate applies to that month, and SOCSO and EIS are charged on the full wage up to the ceiling. Employers must recompute, not repeat the normal month.</div>
+  </section>
+
+  <section class="section">
+    <h2>Which deductions are compulsory</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><small>EPF / KWSP</small><b>11%</b><span>Employee, all wages, no ceiling. Employer 13% up to RM5,000, 12% above.</span></div>
+      <div class="kpi"><small>SOCSO / PERKESO</small><b>0.5%</b><span>Employee, first category. Employer 1.75%. Capped at RM6,000 of wages.</span></div>
+      <div class="kpi"><small>EIS / LINDUNG KERJAYA</small><b>0.2%</b><span>Employee, employer 0.2%, capped at RM6,000. Not for workers aged 60 or foreign workers.</span></div>
+      <div class="kpi"><small>PCB / MTD</small><b>Varies</b><span>Monthly tax deduction, separate calculator. Starts at about RM3,100 a month for a single person.</span></div>
+    </div>
+  </section>
+
+
+  <section class="section faq" id="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How much is deducted from a RM4,000 salary in Malaysia?</summary><div class="ans"><p>For a citizen under 60 in 2026: EPF RM440, SOCSO RM19.75 and EIS RM7.90 — RM467.65 in total, leaving RM3,532.35 before tax. The employer separately pays RM520 of EPF, RM69.35 of SOCSO and RM7.90 of EIS.</p></div></details>
+<details><summary>Is EPF 11% of my exact salary?</summary><div class="ans"><p>No. KWSP's Third Schedule sets a fixed contribution for each wage band, and the amount is 11% of the top of your band, rounded up. Employers that multiply your exact wage by 11% remit the wrong amount, even if the difference is small.</p></div></details>
+<details><summary>What is the SOCSO wage ceiling in 2026?</summary><div class="ans"><p>RM6,000 a month, in force since 1 October 2024. Wages above RM6,000 use the highest band: RM104.15 employer and RM29.75 employee for the standard first category, plus LINDUNG 24 Jam where it applies.</p></div></details>
+<details><summary>Do I have to pay LINDUNG 24 Jam?</summary><div class="ans"><p>It is mandatory for foreign workers from 1 June 2026 at 0.75% of wages, paid entirely by the employee. For Malaysian employees it became voluntary from 8 July 2026, after a Cabinet decision; those who opted out pay only the 0.5% invalidity share.</p></div></details>
+<details><summary>At what age do I stop contributing to EPF?</summary><div class="ans"><p>From age 60 an employee contributes nothing and the employer contributes 4%, and contributions stop entirely at 75. SOCSO and EIS also change: workers who reached 60 move to the second category, and EIS stops once you are 60.</p></div></details>
+<details><summary>Does my bonus change the EPF rate?</summary><div class="ans"><p>Yes. The employer's rate depends on the wages for that month. A bonus that lifts a RM4,500 wage above RM5,000 moves the employer to 12% for that month, and the employee share is recalculated on the higher band as well.</p></div></details>
+  </section>
+
+  <section class="section">
+    <div class="sources">
+      <h3>Sources <span class="src-date">checked 2026-12-07</span></h3>
+      <ul>
+        <li>KWSP — EPF mandatory contribution rates and the Third Schedule effective October 2025 wages — <a href="https://www.kwsp.gov.my/en/employer/responsibilities/mandatory-contribution" rel="noopener nofollow" target="_blank">kwsp.gov.my</a>.</li>
+<li>KWSP — EPF Act 1991 Third Schedule (wage bands, rounding, above RM20,000 rule) — <a href="https://www.kwsp.gov.my/en/epf-act-1991-third-schedule" rel="noopener nofollow" target="_blank">kwsp.gov.my</a>.</li>
+<li>PERKESO — contribution rates, Act 4 and Act 800 schedules, RM6,000 wage ceiling — <a href="https://www.perkeso.gov.my/en/our-services/contribution.html" rel="noopener nofollow" target="_blank">perkeso.gov.my</a>.</li>
+<li>PERKESO — FAQ on LINDUNG 24 Jam / SKBBK (0.75% phase from 1 June 2026, mandatory for foreign workers, voluntary for locals from 8 July 2026) — <a href="https://www.perkeso.gov.my/" rel="noopener nofollow" target="_blank">perkeso.gov.my</a>.</li>
+      </ul>
+      <p style="margin:10px 0 0">This is an estimate for planning, not payroll or tax advice. Confirm with KWSP, PERKESO or LHDN before you rely on it.</p>
+    </div>
+    <h2 class="mt16" style="font-size:1.05rem">Related calculators</h2>
+    <div class="related">
+      <a href="pcb-income-tax-calculator.html"><strong>PCB and income tax calculator</strong><span>Monthly tax deduction and the YA 2026 annual tax.</span></a>
+<a href="overtime-calculator-malaysia.html"><strong>Overtime calculator</strong><span>1.5× overtime and rest-day pay under the Employment Act.</span></a>
+<a href="index.html"><strong>e-Invoice deadline checker</strong><span>When MyInvois becomes mandatory for your turnover.</span></a>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand"><span class="brand-mark">RM</span> MY Pay Lab</div>
+        <p>EPF, SOCSO and tax calculators 2026. Independent tool, not affiliated with KWSP, PERKESO or LHDN.</p>
+        <p><a href="privacy.html">Privacy</a></p>
+      </div>
+      <div class="foot">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="epf-socso-eis-calculator.html">EPF &amp; SOCSO</a></li>
+          <li><a href="pcb-income-tax-calculator.html">PCB &amp; income tax</a></li>
+          <li><a href="overtime-calculator-malaysia.html">Overtime</a></li>
+          <li><a href="index.html">e-Invoice</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>More free calculators</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">All free calculators</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 MY Pay Lab. Rates checked 7 December 2026.</div>
+  </div>
+</footer>
+
+<script>
+
+  var LOC='en-MY';
+  var nf0=new Intl.NumberFormat(LOC,{maximumFractionDigits:0});
+  var nf2=new Intl.NumberFormat(LOC,{minimumFractionDigits:2,maximumFractionDigits:2});
+  var PRE="RM";
+  function money0(v){ return PRE+nf0.format(Math.round(v)); }
+  function money2(v){ return PRE+nf2.format(v); }
+  function num(id){ var el=document.getElementById(id); if(!el) return 0; var v=parseFloat(String(el.value).replace(/,/g,'')); return isFinite(v)?v:0; }
+  function txt(id,v){ var el=document.getElementById(id); if(el) el.textContent=v; }
+  function pct(v){ return (v*100).toLocaleString(LOC,{maximumFractionDigits:2})+'%'; }
+  function on(ids,fn){ ids.forEach(function(id){ var el=document.getElementById(id); if(el){ el.addEventListener('input',fn); el.addEventListener('change',fn); } }); }
+  function qs(k){ try{ return new URLSearchParams(location.search).get(k); }catch(e){ return null; } }
+
+  function epfBand(w, erRate, eeRate){
+    if(w<=0) return {ee:0, er:0};
+    if(w>20000){
+      var total=Math.ceil((erRate+eeRate)*w);
+      var ee=Math.ceil(eeRate*w);
+      return {ee:ee, er:total-ee, total:total};
+    }
+    var bandW = w<=5000?20:100;
+    var upper = Math.ceil(w/bandW)*bandW;
+    var ee2=Math.ceil(eeRate*upper), er2=Math.ceil(erRate*upper);
+    return {ee:ee2, er:er2, total:ee2+er2, upper:upper};
+  }
+  function bandMid(w){
+    var cap=Math.min(w,6000);
+    if(cap<=30) return 15; if(cap<=50) return 40; if(cap<=70) return 60; if(cap<=100) return 85;
+    if(cap<=140) return 120; if(cap<=200) return 170; if(cap<=300) return 250; if(cap<=400) return 350;
+    var start=400+Math.floor((cap-400.0001)/100)*100;
+    return start+50;
+  }
+  function r5(x){ return Math.round(x*20)/20; }
+  function socso(w, cat2){
+    var mid=bandMid(w);
+    if(cat2) return {ee:0, er:r5(0.0125*mid)};
+    return {ee:r5(0.005*mid), er:r5(0.0175*mid)};
+  }
+  function eis(w, eligible){
+    if(!eligible) return {ee:0, er:0};
+    var mid=bandMid(w);
+    return {ee:r5(0.002*mid), er:r5(0.002*mid)};
+  }
+  function skbbk(w, on2){
+    if(!on2) return 0;
+    return r5(0.0075*bandMid(w));
+  }
+
+  function calc(){
+    var w=num('wage'), age=document.getElementById('age').value, citizen=document.getElementById('citizen').value;
+    var sk=document.getElementById('skbbk').checked;
+    var erRate, eeRate, age60=false, cat2=false;
+    if(citizen==='foreign'){ erRate=0.02; eeRate=0.02; }
+    else if(age==='60'){ erRate=0.04; eeRate=0; age60=true; }
+    else { erRate = w<=5000?0.13:0.12; eeRate=0.11; }
+    var epf=epfBand(w, erRate, eeRate);
+    cat2 = (age==='60');
+    var soc=socso(w,cat2);
+    var eisOn = citizen!=='foreign' && age!=='60';
+    var ins=eis(w,eisOn);
+    var skb=skbbk(w,sk && citizen!=='foreign');
+    var ded=epf.ee+soc.ee+ins.ee+skb;
+    var net=w-ded;
+    var erCost=w+epf.er+soc.er+ins.er;
+    txt('aNet',money2(net));
+    txt('aText','From '+money2(w)+', '+money2(ded)+' is deducted ('+pct(w>0?ded/w:0)+'). Your employer adds '+money2(epf.er+soc.er+ins.er)+' on top.');
+    txt('aEpf',money2(epf.ee));
+    txt('aSocso',money2(soc.ee));
+    txt('rWage',money2(w));
+    txt('rEpfEe',money2(epf.ee));
+    txt('rEpfEr',money2(epf.er));
+    txt('rEpfTotal',money2(epf.total));
+    txt('rSocEe',money2(soc.ee));
+    txt('rSocEr',money2(soc.er));
+    txt('rEisEe',money2(ins.ee));
+    txt('rEisEr',money2(ins.er));
+    txt('rSkb',skb>0?money2(skb):'—');
+    txt('rDed',money2(ded));
+    txt('rNet',money2(net));
+    txt('rErCost',money2(erCost));
+    txt('rErTotal',money2(erCost-w));
+    txt('rRatio',pct(w>0?ded/w:0));
+    txt('rAnnualNet',money2(net*12));
+    txt('rAnnualEpf',money2(epf.total*12));
+    txt('rBand',epf.upper?('Wage band up to RM'+nf0.format(epf.upper)):'Above RM20,000: percentages on actual wages');
+    var pctEe=w>0?epf.ee/w:0, pctEr=w>0?epf.er/w:0;
+    txt('rEpfPct',(pctEe*100).toFixed(2)+'% / '+(pctEr*100).toFixed(2)+'%');
+    var tb=document.getElementById('epfBody'); tb.innerHTML='';
+    [1000,2000,3000,4000,5000,5500,6000,8000,10000,15000].forEach(function(x){
+      var e=epfBand(x, x<=5000?0.13:0.12, 0.11);
+      var s=socso(x,false), i=eis(x,true);
+      tb.innerHTML+='<tr><td>'+money0(x)+'</td><td>'+money0(e.ee)+'</td><td>'+money0(e.er)+'</td><td>'+money0(e.total)+'</td><td>'+money0(s.ee)+'</td><td>'+money0(s.er)+'</td><td>'+money0(i.ee)+'</td><td>'+money0(x-e.ee-s.ee-i.ee)+'</td></tr>';
+    });
+  }
+  ['wage'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+  ['age','citizen'].forEach(function(id){document.getElementById(id).addEventListener('change',calc);});
+  document.getElementById('skbbk').addEventListener('change',calc);
+  (function(){var q=qs('wage'); if(q) document.getElementById('wage').value=q;})();
+  calc();
+
+</script>
+<script async src="https://rulecalc.io/ga4.js"></script>
+<script src="https://rulecalc.io/report-share.js"
+  data-lang="en"
+  data-report-target="#resultCard"
+  data-cta-href="https://rulecalc.io/"
+  data-cta-label="More free calculators"
+  data-cta-note="Tax and payroll tools for 12 countries"></script>
+<script src="https://rulecalc.io/url-state.js" defer></script>
+</body>
+</html>
