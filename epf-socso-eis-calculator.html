@@ -227,7 +227,7 @@ footer.site{margin-top:40px;border-top:1px solid var(--line);background:var(--ca
         <div class="rrow"><span class="k">EIS employee</span><span class="v neg" id="rEisEe">RM0.00</span></div>
         <div class="rrow"><span class="k">LINDUNG 24 Jam (optional)</span><span class="v neg" id="rSkb">—</span></div>
         <div class="rrow total"><span class="k">Total deducted</span><span class="v" id="rDed">RM0.00</span></div>
-        <div class="rrow"><span class="k">EPF employer</span><span class="v" id="rEpfEr">RM0.00</span></div>
+        <div class="rrow"><span class="k">EPF employer (<span id="rEpfErPct">13%</span>)</span><span class="v" id="rEpfEr">RM0.00</span></div>
         <div class="rrow"><span class="k">EPF total credited to your account</span><span class="v" id="rEpfTotal">RM0.00</span></div>
         <div class="rrow"><span class="k">SOCSO employer</span><span class="v" id="rSocEr">RM0.00</span></div>
         <div class="rrow"><span class="k">EIS employer</span><span class="v" id="rEisEr">RM0.00</span></div>
@@ -426,7 +426,8 @@ footer.site{margin-top:40px;border-top:1px solid var(--line);background:var(--ca
     txt('rAnnualEpf',money2(epf.total*12));
     txt('rBand',epf.upper?('Wage band up to RM'+nf0.format(epf.upper)):'Above RM20,000: percentages on actual wages');
     var pctEe=w>0?epf.ee/w:0, pctEr=w>0?epf.er/w:0;
-    txt('rEpfPct',(pctEe*100).toFixed(2)+'% / '+(pctEr*100).toFixed(2)+'%');
+    txt('rEpfPct',(pctEe*100).toFixed(2)+'%');
+    txt('rEpfErPct',(pctEr*100).toFixed(2)+'%');
     var tb=document.getElementById('epfBody'); tb.innerHTML='';
     [1000,2000,3000,4000,5000,5500,6000,8000,10000,15000].forEach(function(x){
       var e=epfBand(x, x<=5000?0.13:0.12, 0.11);
